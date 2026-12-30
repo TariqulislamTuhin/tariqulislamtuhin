@@ -35,7 +35,6 @@ dashboards and GraphQL/REST APIs.
 | | Contribution | Result |
 |---|---|---|
 | ✅ merged | [vercel/next.js#95242](https://github.com/vercel/next.js/pull/95242) — Turbopack: dedupe `filename`/`exportedName` in server-reference-manifest | Fixes manifests growing past 170 MB on large App Router apps ([#95239](https://github.com/vercel/next.js/issues/95239)) |
-| 🔄 in review | [vercel/next.js#98868](https://github.com/vercel/next.js/pull/98868) — Turbopack: share the server actions loader between pages with the same actions | Max RSS 9.6 GB → 6.6 GB on a 661-page build |
 
 ---
 
